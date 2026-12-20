@@ -1,0 +1,18 @@
+# ==============================================================================
+# Latest News Timeline (Papers Only)
+# ==============================================================================
+
+- date: "2026.12"
+  tag: "Paper"
+  highlight: true
+  content: >-
+    Two papers, <a href="https://xinnan-zhu.github.io/JointEdit3D-Page/" target="_blank" rel="noopener"><strong>JointEdit3D</strong></a>
+    and <a href="https://arxiv.org/abs/2606.14168" target="_blank" rel="noopener"><strong>MUSE</strong></a>,
+    are accepted to <strong>ICLR 2027</strong>!
+
+- date: "2026.09"
+  tag: "Paper"
+  highlight: true
+  content: >-
+    One paper, <a href="https://arxiv.org/pdf/2609.37655" target="_blank" rel="noopener"><strong>Exemplar2VQA</strong></a>,
+    is accepted to <strong>NeurIPS 2026</strong>!

@@ -1,0 +1,20 @@
+<section class="section" id="news">
+  <h2 class="section-title">News</h2>
+
+  <ul class="news-list" id="news-list">
+    {% for item in site.data.news %}
+    <li class="news-row{% if forloop.index > 6 %} is-extra-news is-hidden{% endif %}">
+      <time class="news-date">{{ item.date }}</time>
+      <div class="news-body">
+        {% if item.tag == "Paper" %}🎉 {% elsif item.tag == "Award" %}🏆 {% elsif item.tag == "Internship" %}💼 {% elsif item.tag == "Talk" %}🎙️ {% elsif item.tag == "Release" %}🚀 {% endif %}{{ item.content }}
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+
+  <div class="more-wrap">
+    <button type="button" class="text-toggle-btn" id="toggle-news-btn" data-expanded="false">
+      <span class="toggle-label">Show older news</span>
+    </button>
+  </div>
+</section>

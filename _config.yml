@@ -1,0 +1,66 @@
+# ==============================================================================
+# Personal Academic Homepage Configuration (Jekyll / GitHub Pages)
+# ==============================================================================
+
+title: "Xinnan Zhu"
+subtitle: "M.S. Candidate in Computer Technology · ECNU"
+description: "Academic homepage of Xinnan Zhu (朱鑫楠) — M.S. Candidate at East China Normal University and Research Intern at Shanghai AI Laboratory, working on Embodied AI, Robot Learning, and Computer Vision."
+url: "https://xinnan-zhu.github.io"
+baseurl: ""
+lang: "en"
+
+default_theme: "light"
+last_updated: "December 2026"
+
+author:
+  name: "Xinnan Zhu"
+  native_name: "朱鑫楠"
+  handle: "~/xinnan-zhu"
+  role: "M.S. Candidate in Computer Technology"
+  affiliation: "East China Normal University"
+  affiliation_url: ""
+  location: "Shanghai, China"
+  status: "" # Optional callout note; leave empty "" to hide
+  email: "zxn.koala@gmail.com"
+  avatar: "/assets/img/avatar.png"
+  cv_url: "" # Optional; leave empty "" to hide CV button
+  highlight_name: "Xinnan Zhu"
+
+  bio:
+    - >-
+      I am a Master's student in Computer Technology at
+      <strong>East China Normal University</strong>,
+      advised by Prof. <a href="https://tanxincs.github.io/" target="_blank" rel="noopener">Xin Tan</a>.
+      Currently, I am also a Research Intern at the
+      <strong>Shanghai AI Laboratory</strong>.
+      Previously, I received my B.Eng. from <strong>Zhejiang University of Technology</strong>.
+    - >-
+      My research focuses on <strong>Embodied AI</strong>, <strong>Robot Learning</strong>, and
+      <strong>Computer Vision</strong>.
+
+  # Optional bullet list under bio (uncomment to show)
+  # research_interests:
+  #   - "Embodied AI"
+  #   - "Robot Learning"
+  #   - "Computer Vision"
+
+  socials:
+    - name: "Google Scholar"
+      icon: "scholar"
+      url: "https://scholar.google.com/citations?user=atndo0MAAAAJ"
+    - name: "GitHub"
+      icon: "github"
+      url: "https://github.com/xinnan-zhu"
+
+markdown: kramdown
+permalink: pretty
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - preview.sh
+  - scripts/
+  - publications.bib
+  - node_modules/
+  - vendor/

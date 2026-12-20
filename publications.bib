@@ -1,0 +1,56 @@
+% ==============================================================================
+% Master BibTeX file for Xinnan Zhu's Publications (Ordered by Contribution)
+% Run `python3 scripts/bib2yaml.py` to sync with _data/publications.yml
+% ==============================================================================
+
+@inproceedings{zhu2027jointedit3d,
+  title       = {JointEdit3D: Feed-Forward 3D Scene Editing in a Unified Latent Space},
+  author      = {Xinnan Zhu* and Ruijie Xu* and Jiayu Ying and Daoguo Dong and Jiachen Xu and Yuan Xie and Xin Tan†},
+  booktitle   = {International Conference on Learning Representations (ICLR)},
+  venue       = {ICLR 2027},
+  venue_short = {ICLR '27},
+  year        = {2027},
+  award       = {First Author},
+  selected    = {true},
+  topics      = {3D Vision},
+  teaser      = {/assets/img/jointedit3d_method.png},
+  tldr        = {Feed-forward unified RGB-geometry latent framework that jointly generates edited multi-view RGB and 3D geometry from a source video and a single edited reference frame, alongside SceneEdit3D-15K and SceneEdit3D-Bench.},
+  project     = {https://xinnan-zhu.github.io/JointEdit3D-Page/},
+  paper       = {https://arxiv.org/pdf/2606.13345},
+  code        = {https://github.com/xinnan-zhu/JointEdit3D},
+  dataset     = {https://huggingface.co/datasets/koalaccc/SceneEdit3D-15K},
+  abstract    = {Traditional 3D scene editing methods rely on time-consuming per-scene optimization and often struggle to preserve consistency between multi-view appearance and 3D geometry. We present JointEdit3D, a feed-forward editing framework operating in a unified RGB-geometry latent space that jointly synthesizes target multi-view images and 3D geometry given only a source video and a single edited reference view. To prevent unintended modifications to unedited background regions, we introduce a SceneAnchor branch with region-aware edit/background constraints that inject source structure while keeping pretrained priors frozen. We further build an automated 3D rendering pipeline and open-source SceneEdit3D-15K (15K paired editing samples) and SceneEdit3D-Bench for standardized evaluation.}
+}
+
+@inproceedings{xu2027muse,
+  title       = {MUSE: Agentic 3D Scene Authoring via Memory-Grounded Incremental Requirement Satisfaction},
+  author      = {Ruijie Xu* and Xinnan Zhu* and Jiayu Ying and Daoguo Dong and Yuzhou Ji and Xin Tan†},
+  booktitle   = {International Conference on Learning Representations (ICLR)},
+  venue       = {ICLR 2027},
+  venue_short = {ICLR '27},
+  year        = {2027},
+  award       = {Co-First Author},
+  selected    = {true},
+  topics      = {3D Vision, Embodied AI},
+  teaser      = {/assets/img/muse_teaser.png},
+  tldr        = {Unifies text-driven 3D scene construction and preservation-aware local editing via Architect/Sculptor/Inspector multi-agent collaboration and hierarchical Working, Scene, and Skill Memory, evaluated on AuthorBench.},
+  paper       = {https://arxiv.org/pdf/2606.14168},
+  arxiv       = {https://arxiv.org/abs/2606.14168},
+  abstract    = {Existing text-driven 3D scene generation methods struggle to track multi-turn complex requirements and frequently require regenerating the entire scene when making localized edits. We propose MUSE, a memory-grounded multi-agent framework that formulates controllable 3D scene authoring as incremental requirement satisfaction, unifying initial construction and preservation-aware local editing in one iterative loop. MUSE coordinates specialized Architect, Sculptor, and Inspector agents backed by hierarchical Working, Scene, and Skill Memory to satisfy newly added spatial and semantic constraints without disrupting existing structures. Evaluated on AuthorBench, MUSE substantially improves complex construction success rates and local editing preservation.}
+}
+
+@inproceedings{ying2026exemplar2vqa,
+  title       = {Exemplar2VQA: A Scalable Exemplar-Driven Visual Question Answering Generation Framework via Multi-Agent Coding},
+  author      = {Jiayu Ying and Qijian Tian and Ruijie Xu and Xinnan Zhu and Daoguo Dong and Jiachen Xu and Xin Tan†},
+  booktitle   = {Advances in Neural Information Processing Systems (NeurIPS)},
+  venue       = {NeurIPS 2026},
+  venue_short = {NeurIPS '26},
+  year        = {2026},
+  selected    = {true},
+  topics      = {Embodied AI, 3D Vision},
+  teaser      = {/assets/img/exemplar2vqa_pipeline.png},
+  tldr        = {Scalable exemplar-driven framework that synthesizes high-fidelity 3D spatial VQA data in simulated environments via multi-agent coding and deterministic geometric utilities.},
+  paper       = {https://arxiv.org/pdf/2609.37655},
+  code        = {https://github.com/yingjiayu12/Exemplar2VQA},
+  abstract    = {Advancing spatial intelligence in Multimodal Large Language Models (MLLMs) is bottlenecked by the scarcity of complex, scalable 3D question-answer (QA) data. While manual annotation is labor-intensive, directly utilizing LLMs to synthesize spatial QA pairs often fails due to their inherent deficiencies in 3D geometric computation. We introduce Exemplar2VQA, a scalable exemplar-driven visual question answering generation framework that rapidly synthesizes large-scale spatial QA pairs in simulated environments via multi-agent coding. By equipping collaborative agents with a dual-track framework and deterministic geometric utilities, Exemplar2VQA bypasses hallucination-prone implicit reasoning and enables autonomous, high-fidelity, scalable data generation for spatial reasoning.}
+}

@@ -1,0 +1,15 @@
+<nav class="top-jump-nav" aria-label="Section links">
+  <a href="#news">News</a>
+  <span class="nav-sep">/</span>
+  <a href="#publications">Publications</a>
+  <span class="nav-sep">/</span>
+  <a href="#internships">Internships</a>
+  <span class="nav-sep">/</span>
+  <a href="#education">Education</a>
+  <span class="nav-sep">/</span>
+  <a href="#awards">Awards</a>
+  {% if site.author.cv_url %}
+  <span class="nav-sep">/</span>
+  <a href="{{ site.author.cv_url | relative_url }}" target="_blank" rel="noopener">CV</a>
+  {% endif %}
+</nav>

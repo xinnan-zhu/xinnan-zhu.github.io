@@ -1,0 +1,14 @@
+<section class="section" id="awards">
+  <h2 class="section-title">Honors &amp; Awards</h2>
+
+  <ul class="awards-list">
+    {% for award in site.data.awards %}
+    <li class="award-row">
+      <span class="award-year">{{ award.date }}</span>
+      <div class="award-content">
+        <strong>{{ award.title }}</strong>{% if award.badge %} <span class="award-pill">{{ award.badge }}</span>{% endif %}{% if award.issuer %}, {{ award.issuer }}{% endif %}{% if award.detail %} <span class="award-detail">({{ award.detail }})</span>{% endif %}
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</section>

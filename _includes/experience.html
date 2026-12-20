@@ -1,0 +1,26 @@
+<section class="section" id="internships">
+  <h2 class="section-title">Experience</h2>
+
+  <div class="exp-strip">
+    {% for exp in site.data.experience %}
+    <div class="exp-col">
+      {% if exp.logo %}
+      <div class="exp-logo-box">
+        <img src="{{ exp.logo | relative_url }}" alt="{{ exp.org | escape }}" class="exp-logo" loading="lazy">
+      </div>
+      {% endif %}
+
+      <div class="exp-org">
+        {% if exp.org_url %}
+        <a href="{{ exp.org_url }}" target="_blank" rel="noopener">{{ exp.org }}</a>
+        {% else %}
+        {{ exp.org }}
+        {% endif %}
+      </div>
+
+      <div class="exp-date">{{ exp.period }}</div>
+      <div class="exp-desc">{{ exp.role }}{% if exp.focus %} · {{ exp.focus }}{% endif %}</div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
