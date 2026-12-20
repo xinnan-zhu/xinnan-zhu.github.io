@@ -4,9 +4,9 @@
   <ul class="awards-list">
     {% for award in site.data.awards %}
     <li class="award-row">
-      <span class="award-year">{{ award.date }}</span>
+      <span class="award-icon" aria-hidden="true">{{ award.icon }}</span>
       <div class="award-content">
-        <strong>{{ award.title }}</strong>{% if award.badge %} <span class="award-pill">{{ award.badge }}</span>{% endif %}{% if award.issuer %}, {{ award.issuer }}{% endif %}{% if award.detail %} <span class="award-detail">({{ award.detail }})</span>{% endif %}
+        <strong>{{ award.prize }}</strong>{% if award.event %}, {{ award.event }}{% endif %} <span class="award-date">({{ award.date }})</span>
       </div>
     </li>
     {% endfor %}

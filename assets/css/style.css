@@ -750,11 +750,11 @@ button {
 
 .award-row {
   display: grid;
-  grid-template-columns: 78px minmax(0, 1fr);
-  gap: 12px;
-  padding: 6px 0;
+  grid-template-columns: 28px minmax(0, 1fr);
+  gap: 8px;
+  padding: 7px 0;
   border-bottom: 1px solid #f5f5f5;
-  font-size: 14.5px;
+  font-size: 14.8px;
   align-items: baseline;
 }
 
@@ -762,18 +762,23 @@ button {
   border-bottom: none;
 }
 
-.award-year {
-  font-family: var(--font-mono);
-  font-size: 13px;
-  color: var(--text-light);
+.award-icon {
+  font-size: 15px;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.award-content {
+  color: #333333;
 }
 
 .award-content strong {
   color: #111111;
+  font-weight: 700;
 }
 
-.award-detail {
-  color: var(--text-muted);
+.award-date {
+  color: var(--text-light);
   font-size: 13.8px;
 }
 

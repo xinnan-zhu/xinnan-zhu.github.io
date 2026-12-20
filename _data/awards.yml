@@ -2,25 +2,31 @@
 # Honors & Awards
 # ==============================================================================
 
-- date: "2025.02"
-  title: "Mathematical Contest in Modeling (MCM/ICM)"
-  badge: "Meritorious Winner"
+- icon: "🏆"
+  prize: "Meritorious Winner"
+  event: "Mathematical Contest in Modeling (MCM/ICM)"
+  date: "2025.02"
 
-- date: "2024.11"
-  title: "China Robot Competition and RoboCup China Open — 1:12 Scale Intelligent Vehicle Challenge"
-  badge: "National First Prize"
+- icon: "🥇"
+  prize: "National First Prize"
+  event: "China Robot Competition and RoboCup China Open — 1:12 Scale Intelligent Vehicle Challenge"
+  date: "2024.11"
 
-- date: "2024.10"
-  title: "Zhejiang Provincial Government Scholarship"
+- icon: "🎓"
+  prize: "Zhejiang Provincial Government Scholarship"
+  date: "2024.10"
 
-- date: "2024.07"
-  title: "China Service Outsourcing Innovation and Entrepreneurship Competition"
-  badge: "National Third Prize"
+- icon: "🥉"
+  prize: "National Third Prize"
+  event: "China Service Outsourcing Innovation and Entrepreneurship Competition"
+  date: "2024.07"
 
-- date: "2024.05"
-  title: "China Robot Competition and RoboCup China Open — Advanced Vision, 3D Object Recognition"
-  badge: "National First Prize"
+- icon: "🥇"
+  prize: "National First Prize"
+  event: "China Robot Competition and RoboCup China Open — Advanced Vision, 3D Object Recognition"
+  date: "2024.05"
 
-- date: "2024.05"
-  title: "RoboMaster University League — Sentry Robot"
-  badge: "First Prize"
+- icon: "🥇"
+  prize: "First Prize"
+  event: "RoboMaster University League — Sentry Robot"
+  date: "2024.05"
