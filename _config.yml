@@ -18,12 +18,12 @@ author:
   handle: "~/xinnan-zhu"
   role: "M.S. Candidate in Computer Technology"
   affiliation: "East China Normal University"
-  affiliation_url: ""
+  # affiliation_url: "" # Uncomment to link your university
   location: "Shanghai, China"
-  status: "" # Optional callout note; leave empty "" to hide
+  # status: "" # Uncomment to display a callout note below bio
   email: "zxn.koala@gmail.com"
   avatar: "/assets/img/avatar.png"
-  cv_url: "" # Optional; leave empty "" to hide CV button
+  # cv_url: "/assets/cv/Xinnan_Zhu_CV.pdf" # Uncomment when you add a CV PDF
   highlight_name: "Xinnan Zhu"
 
   bio:
